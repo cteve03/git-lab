@@ -21,3 +21,7 @@
 
 - 已在克隆目录完成修改、提交和推送。
 - 回到原仓库执行 git pull，验证远程更新可以同步。
+## 实验完成确认
+
+- 已完成一次「修改 → add → commit → push」的完整闭环。
+- 远程仓库：https://github.com/cteve03/git-lab
